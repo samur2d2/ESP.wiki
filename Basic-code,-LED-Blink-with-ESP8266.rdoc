@@ -1,0 +1,13 @@
+## The following code will just blick the blue Led on your ESP8266.
+
+## Code:
+  void setup() {
+    pinMode(LED_BUILTIN, OUTPUT);     // Initialize the LED_BUILTIN pin as an output
+  }
+
+  void loop() {
+    digitalWrite(LED_BUILTIN, LOW);   // Turn the LED on with LOW output
+    delay(1000);                      // Wait for a second
+    digitalWrite(LED_BUILTIN, HIGH);  // Turn the LED off with HIGH output
+    delay(2000);                      // Wait for two seconds
+  }
