@@ -28,13 +28,20 @@ O parâmetro buttonPressed é uma função que deve ser definida antes do setup.
 
 https://user-images.githubusercontent.com/82621923/199780626-c33899e3-a131-4fd3-b7f2-f02be0fd043f.png
 
+Dentro da função loop(), teremos uma condição para apagar o led, que vai depender de o tempo atual (millis) ser maior do que 1s em relação à ultima vez que a condição foi atendida:
+
+Caso a condição ocorra, atualizamos o tempo de referência (timePassed) e apagamos o led (com o comando HIGH).
+
+https://user-images.githubusercontent.com/82621923/199781071-cb3b4c26-508b-4c7c-a148-be90d5752c42.png
+
+
 
 === Código completo:
   const int button = 14; //GPIO14 = pino D5
   unsigned long timePassed = 0;
   
   IRAM_ATTR void buttonPressed(){
-    digitalWrite(LED_BUILTIN, HIGH);
+    digitalWrite(LED_BUILTIN, LOW);
   }
   
   void setup() {
