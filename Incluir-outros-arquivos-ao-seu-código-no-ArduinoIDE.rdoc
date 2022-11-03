@@ -1,0 +1,49 @@
+== Explicando a ideia:
+Muitas vezes utilizamos códigos longos, vindos de bibliotecas prontas, nos quais nós mesmos não precisamos alterar muitas coisas.
+
+Por exeomplo, veja abaixo um código simples para conectar a ESP8266 a uma rede wifi.
+
+https://user-images.githubusercontent.com/82621923/199812161-bc47e19b-bca5-47c3-845a-5c0177b37fed.png
+
+Utilizando um include com as funções "padrões" você consegue reduzir em muitas linhas o seu código.
+
+== Como incluir outros códigos à minha main:
+
+Primeiro, clique no ícone indicado (ou aperte CTRL+SHIFT+N) para adicionar uma nova aba ao seu projeto:
+
+https://user-images.githubusercontent.com/82621923/199812993-a4131f26-b02a-4fef-ba5e-d713cfd2683e.png
+
+Feito isso, na parte inferior da IDE você deve ver uma barra amarela pedindo pra que você escolha um nome para a nova aba:
+
+https://user-images.githubusercontent.com/82621923/199813277-4462766c-d424-4dbf-bb09-479da2fd2ad0.png
+
+Após colocar o nome e clicar em OK, uma nova aba deverá aparecer no seu projeto:
+
+https://user-images.githubusercontent.com/82621923/199813399-7381135b-247a-4414-af54-ef04178f535a.png
+
+Quase pronto, agora vamos copiar a função setup_wifi() e colar nessa aba:
+
+Main:
+
+https://user-images.githubusercontent.com/82621923/199813793-24356b71-bd7f-4a1b-aa4d-c600a895a7e1.png
+
+Nova aba criada:
+
+https://user-images.githubusercontent.com/82621923/199813753-d902c8fb-306d-42bc-887b-a85c01426f68.png
+
+Note que não foi preciso utilizar nenhum "include" para este arquivo na minha Main. Isso porque cada aba criada se comporta como uma continuação da sua Main, então tome cuidado com variáveis com nomes iguais.
+
+== Agora testando o novo código:
+Tudo funciona corretamente...
+
+https://user-images.githubusercontent.com/82621923/199814301-da28c3bb-9dcc-4bf7-bd04-8ffa8ee008bd.png
+
+== Salvando o projeto:
+Para salvar o projeto completos, com várias abas, você pode compactar para um arquivo.rar ou então salvar cada código separadamente aqui no github. Basta lembrar que os arquivos devem estar na mesma pasta quando você for editá-los.
+
+https://user-images.githubusercontent.com/82621923/199814699-367b1785-00ae-4672-aedf-1f859fd6023b.png
+
+
+
+
+
