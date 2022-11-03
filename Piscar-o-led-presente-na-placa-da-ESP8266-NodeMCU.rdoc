@@ -1,6 +1,6 @@
 O código abaixo serve apenas para piscar um led, apenas para testar a comunicação da porta serial com a placa
 
-## Código completo:
+== Código completo:
   void setup() {
     pinMode(LED_BUILTIN, OUTPUT);     // Initialize the LED_BUILTIN pin as an output
   }
