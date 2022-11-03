@@ -1,6 +1,6 @@
-## The following code will just blick the blue Led on your ESP8266.
+O código abaixo serve apenas para piscar um led, apenas para testar a comunicação da porta serial com a placa
 
-## Code:
+## Código completo:
   void setup() {
     pinMode(LED_BUILTIN, OUTPUT);     // Initialize the LED_BUILTIN pin as an output
   }
