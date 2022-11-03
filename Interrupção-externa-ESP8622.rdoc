@@ -1,0 +1,34 @@
+== Montagem do hardware para o exemplo:
+
+=== Lista de itens necessários para o projeto:
+
+- Um pushbutton;
+- Uma ESP8622 NodeMCU;
+- Uma protoboard;
+- Um resistor de 1k Ohm;
+- Três jumpers macho x maxho;
+
+=== Monte de acordo com a imagem abaixo:
+https://user-images.githubusercontent.com/82621923/199775073-a9909810-627f-4f01-abec-4b5ea0897f45.png
+
+=== Código:
+  const int button = 14; //GPIO14 = pino D5
+  unsigned long timePassed = 0;
+  
+  IRAM_ATTR void buttonPressed(){
+    digitalWrite(LED_BUILTIN, HIGH);
+  }
+  
+  void setup() {
+    Serial.begin(9600);
+    pinMode(button, INPUT);
+    pinMode(LED_BUILTIN, OUTPUT);
+    attachInterrupt(digitalPinToInterrupt(button), buttonPressed, RISING);
+  }
+  
+  void loop() {
+    if(millis() - timePassed >= 1000){
+      timePassed = millis();
+      digitalWrite(LED_BUILTIN, HIGH);
+    }
+  }
