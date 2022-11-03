@@ -11,7 +11,12 @@
 === Monte de acordo com a imagem abaixo:
 https://user-images.githubusercontent.com/82621923/199775073-a9909810-627f-4f01-abec-4b5ea0897f45.png
 
-=== Código:
+=== Explicando o código:
+Primeiro, vamos definir qual porta usaremos para fazer a leitura para a interrupção.
+
+https://user-images.githubusercontent.com/82621923/199777070-c20d845e-9b08-442d-bb1f-75934890b5b2.png
+
+=== Código completo:
   const int button = 14; //GPIO14 = pino D5
   unsigned long timePassed = 0;
   
