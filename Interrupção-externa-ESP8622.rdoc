@@ -1,4 +1,8 @@
 == Montagem do hardware para o exemplo:
+=== Pinagem da esp para utilizar em interrupções externas:
+Qualquer pino GPIO (exceto o D0, GPIO16) pode ser utilizado para essa função.
+
+https://user-images.githubusercontent.com/82621923/199779054-90517e45-8d2f-4d31-91ac-a2e5eb2a67ae.png
 
 === Lista de itens necessários para o projeto:
 
@@ -15,6 +19,15 @@ https://user-images.githubusercontent.com/82621923/199775073-a9909810-627f-4f01-
 Primeiro, vamos definir qual porta usaremos para fazer a leitura para a interrupção.
 
 https://user-images.githubusercontent.com/82621923/199777070-c20d845e-9b08-442d-bb1f-75934890b5b2.png
+
+Na função setup(), vamos definir nosso led da própria ESP8266 como o leg a ser piscado quando apertarmos o botão. Vamos também definir o pino do botão como INPUT e declarar nossa interrupção nesse pino:
+
+https://user-images.githubusercontent.com/82621923/199779999-6aeba1c0-d734-4d47-9935-711f88f0e143.png
+
+O parâmetro buttonPressed é uma função que deve ser definida antes do setup. Nela estamos apenas mandando o led ligar (ele liga em LOW).
+
+https://user-images.githubusercontent.com/82621923/199780626-c33899e3-a131-4fd3-b7f2-f02be0fd043f.png
+
 
 === Código completo:
   const int button = 14; //GPIO14 = pino D5
