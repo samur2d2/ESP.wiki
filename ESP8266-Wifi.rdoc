@@ -1,0 +1,39 @@
+== Você tem duas opções para executar este código.
+=== 1) Usar o cógido da conexão separado do código principal. Isso permite que o código permaneça mais limpo para leitura. Para isso, cole o código abaixo (1) na sua main e, em seguida, aperte CTRL+SHIF+N e escolha um nome para sua outra aba. Nessa aba você irá colar o código (2).
+=== Código (1):
+  #include <ESP8266WiFi.h>
+  //===============================================
+  const String ssid = "your_wifi_ssid";
+  const String password = "your_wifi_password";
+  //===============================================
+  WiFiClient espClient;
+  //===============================================
+  void setup()
+  {
+    Serial.begin(57600);
+    setup_wifi(ssid, password);
+    delay(1000);
+  }
+  //===============================================
+  void loop()
+  {
+    
+  }
+=== Código (2):
+void setup_wifi(String ssid, String password) {
+    delay(10);
+    Serial.println();
+    Serial.print("Connecting to ");
+    Serial.println(ssid);
+    WiFi.begin(ssid, password);
+    
+    while (WiFi.status() != WL_CONNECTED) {
+      delay(500);
+      Serial.print(".");
+    }
+    Serial.println("");
+    Serial.println("WiFi connected");
+    Serial.println("IP address: ");
+    Serial.println(WiFi.localIP());
+  }
+== A outra opção seria utilizar apesnas um arquivo. Para isso, basta colar o código (2) dentro do primeiro (o código 2 é apenas uma função).
